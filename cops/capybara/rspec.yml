@@ -1,6 +1,12 @@
 Capybara/RSpec/CurrentPathExpectation:
   Enabled: true
 
+Capybara/RSpec/CurrentUrlExpectation:
+  Enabled: true
+
+Capybara/RSpec/FindElementValueEq:
+  Enabled: true
+
 Capybara/RSpec/HaveContent:
   Enabled: true
 

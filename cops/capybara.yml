@@ -1,10 +1,28 @@
+Capybara/AbsoluteXPathInElementScope:
+  Enabled: true
+
+Capybara/AlwaysTrueCountQuery:
+  Enabled: true
+
 Capybara/AmbiguousClick:
   Enabled: true
 
 Capybara/AssertStyle:
   Enabled: true
 
+Capybara/ChainedFind:
+  Enabled: true
+
 Capybara/FindAllFirst:
+  Enabled: true
+
+Capybara/IgnoredQueryOption:
+  Enabled: true
+
+Capybara/ModalMethodWithoutBlock:
+  Enabled: true
+
+Capybara/NativeAttribute:
   Enabled: true
 
 Capybara/RedundantWithinFind:
@@ -14,4 +32,10 @@ Capybara/SpecificActions:
   Enabled: true
 
 Capybara/SpecificFinders:
+  Enabled: true
+
+Capybara/UnorderedWindowAccess:
+  Enabled: true
+
+Capybara/VisibilityOption:
   Enabled: true

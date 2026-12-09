@@ -76,6 +76,9 @@ Lint/LambdaWithoutLiteralBlock:
 Lint/LiteralAssignmentInCondition:
   Enabled: true
 
+Lint/MisplacedMagicComment:
+  Enabled: true
+
 Lint/MixedCaseRange:
   Enabled: true
 
