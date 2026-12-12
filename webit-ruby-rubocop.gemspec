@@ -2,7 +2,7 @@
 
 Gem::Specification.new do |spec|
   spec.name        = "webit-ruby-rubocop"
-  spec.version     = "3.2.0"
+  spec.version     = "3.3.0"
   spec.authors     = ["Roland Schwarzer", "Martin Schrader"]
   spec.email       = ["schwarzer@webit.de"]
 
