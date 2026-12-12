@@ -15,9 +15,9 @@ Gem::Specification.new do |spec|
 
   spec.required_ruby_version = Gem::Requirement.new(">= 2.6.0")
 
-  spec.add_dependency "rubocop", "~> 1.90.0"
-  spec.add_dependency "rubocop-capybara", "~> 3.0.0"
-  spec.add_dependency "rubocop-minitest", "~> 0.40.0"
-  spec.add_dependency "rubocop-performance", "~> 1.27.0"
-  spec.add_dependency "rubocop-rake", "~> 0.7.0"
+  spec.add_dependency "rubocop", "~> 1.90"
+  spec.add_dependency "rubocop-capybara", "~> 3.0"
+  spec.add_dependency "rubocop-minitest", "~> 0.40"
+  spec.add_dependency "rubocop-performance", "~> 1.27"
+  spec.add_dependency "rubocop-rake", "~> 0.7"
 end
